@@ -1,0 +1,22 @@
+# Binaries
+/bin/
+*.exe
+*.test
+
+# Coverage and profiles
+*.out
+*.prof
+*.pprof
+/bench/results/
+
+# Local node data
+/data/
+/tmp/
+
+# Fuzz cache is fine to commit; crashers under testdata/fuzz are kept on purpose.
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+PLAN.md
